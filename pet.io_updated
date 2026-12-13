@@ -1,0 +1,133 @@
+//this is pet.io , a random pet generator.
+//an object with all the info needed for the outputs.
+const animal = { // this is an object, basically a list of animals to pick from.
+   tiger: { // for every animal is their animal properties. the properties are to be listed, not randomly chosen from. 
+       name:["Coco", "Charlie", "Sammy", "Lucky", "Mochi", "Buddy", "Pip", "Teddy", "Oreo"], // name of the pets :) 
+       gender:["male", "female"], // the properties to be chosen from are also randomised, but put in an array instead of an object because there wont be a value for each key.
+       furcolor:["Orange and Black", "White and Black", "Golden and Brown", "White and Gray", "Black and Yellow"],
+       eyecolor:["Amber", "Yellow", "Golden", "Blue", "Hazel", "Green"],
+       age:[], // the age is empty for now because this would be filled in using a for loop.
+       specialFeature:["A leg is missing", "Blind", "Excellent vision", "Deaf", "Tail is missing", "Can talk"]
+   }, //tiger ends here.
+   lion: { //lion variations.
+       name:["Sunny", "Peanut", "Honey", "Teddy", "Biscuit", "Charlie", "Muffin", "Pip", "Puff"],
+       gender:["male", "female"],
+       furcolor:["Gray", "Blonde", "Golden", "Orange", "Brown", "White"],
+       eyecolor:["Amber", "Golden", "Brown"],
+       age:[], // age to be filled in using for loop.
+       specialFeature:["A leg is missing", "Blind", "Excellent vision", "Deaf", "tail is missing", "Can talk"]
+   }, //lion ends here.
+   rabbit: { //rabbit variations.
+       name:["Hoppy", "Cotton", "Clover", "Mochi", "Pip", "Cookie", "Blinky", "Snowy", "Coco", "bean"],
+       gender:["male", "female"],
+       eyecolor:["Brown", "Blue", "Gray", "Red", "Pink", "Heterochromatic"],
+       age:[], //age to be filled in using a for loop
+       furcolor:["Brown", "Gray", "White", "Black", "Multicolour"],
+       specialFeature:["A leg is missing", "Blind", "Excellent vision", "Deaf", "tail is missing", "can talk"]
+   }, //rabbit ends here.
+   cat: { //cat variations.
+       name:["mochi", "Coco", "Charlie", "Oreo", "Lucky", "Mittens", "Shadow", "Pumpkin", "Teddy", "Sushi"],
+       gender:["male", "female"],
+       eyecolor:["Blue", "Yellow", "Golden", "Amber", "Green", "Hazel", "Orange", "Copper", "Lilac", "Heterochromatic"],
+       age:[], //age to be filled in using a for loop.
+       furcolor:["Black", "Brown", "White", "Gray", "Lilac", "Red", "Orange", "Multicolour"],
+       specialFeature:["A leg is missing", "Blind", "Excellent vision", "Deaf", "tail is missing", "Can talk", "Pointed ears"]
+   }, //cat ends here.
+   dog: { //I didnt add any dog breed because that would overcomplicate things and I would need to add another object inside the dog object.
+       name:["Buddy", "Charlie", "Coco", "Baley", "Teddy", "Lucky", "Mochi", "Oreo", "Peanut", "Sammy"],
+       gender:["male", "female"],
+       eyecolor:["Brown", "Yellow", "Hazel", "Green", "Blue", "Pink", "Red", "Heterochromatic"],
+       age:[], //age to be filled in using a for loop.
+       furcolor:["Black", "Brown", "Gray", "Lilac", "Red", "Orange", "Gold", "Yellow", "White", "Charcoal"],
+       specialFeature:["Furry tail", "A leg is missing", "Blind", "Excellent vision", "Deaf", "Tail is missing", "Long ears", "Can talk"],
+   }, //dog ends here.
+   elephant: { //elephant variations. one of the weirder animals to have as a pet.
+       name:["Watermelon", "Peanut", "Dumbo", "Bobo", "Lily", "Teddy", "Bubble", "Puff", "Coco", "Mochi", "Bean"],
+       gender:["male", "female"],
+       eyecolor:["Dark brown", "Light brown", "Honey", "Grey", "Blue", "Gold", "Green", "Yellow"],
+       age:[], //age to be filled in using a for loop.
+       skincolor:["Dark grey", "Grey black", "Charcoal", "Light grey", "Red", "Orange", "Brown", "Albino"],
+       specialFeature:["Extra large trunk", "Small ears", "A leg is missing", "One tusk missing", "Long beautiful tusks", "Can talk", "Blind"]
+   }, // elephant ends here. !!DO NOT USE SEMICOLONS TO CLOSE KEY VALUES.
+   fish: {
+       name:["Bubble", "Nemo", "Splash", "Dori", "Finny", "Goldie", "Sunny", "Blue", "Merlin", "Pebble"],
+       gender:["male", "female"],
+       eyecolor:["Black", "Gold", "Silver", "Amber", "Red", "Blue"],
+       age:[], // age to be filled in using for loop.
+       skincolor:["Red", "Orange", "Yellow", "Green", "Blue", "Purple", "Navy blue", "Turquoise", "Cyan", "Black", "Grey", "White", "Multicolour"],
+       specialFeature:["Neon", "Very flared tail", "Different color fin", "Fins are missing", "Tail is missing", "Bites", "Can talk", "radioactive", "Smaller than an ant", "Larger than a watermelon"]
+   }, //fish ends here.
+   bird: {
+       name:["Mantie", "Kiwi", "Sunny", "Tweety", "Coco", "Mango", "Blue", "Chirpy", "Sky", "Sweet", "Candy", "Feppy"],
+       gender:["male", "female"],
+       eyecolor:["Black", "Red", "Yellow", "White", "Grey", "Blue", "Turquoise", "Green"],
+       feathercolor:["Burgundy", "Maroon", "Red", "Vermillion", "Orange", "Peach", "Yellow", "Light Yellow", "Parrot green", "Green", "Forest green", "Bottle green", "Teal", "Turquoise", "Cyan", "Ultramarine blue", "Dust blue", "Royal blue", "Navy blue", "Denim blue", "Black", "White", "Brown", "Gray"], //Do not question the colour variations. I am an artist.
+       age:[], //age to be filled in using for loop.
+       specialFeature:["Excellent vision", "Neon", "Metallic", "Can Talk", "Can't fly", "Huge wings", "Predator", "A leg is missing", "Beak is missing", "Blind", "A hybrid species"]
+   } //bird ends here.
+}; //animal endes here.
+
+//for loops start here.
+for (let i = 1; i <= 25; ++i) { // age of the tigers. max age: 25.
+    animal.tiger.age.push(i); //push is basically the same as append in python. 
+}
+for (let i = 1; i <= 19; ++i) { //age of the lions. max age: 19.
+    animal.lion.age.push(i); //push is basically the same as append in python.
+}
+for (let i = 1; i <= 10; ++i) { //age of the rabbits. max age: 10.
+    animal.rabbit.age.push(i); //push is basically the same as append in python.
+}
+for (let i = 2; i <= 38; i++) { //age of the cats. max age: 38. DO NOT JUDGE THE GRANDPA CAT.
+    animal.cat.age.push(i); //push is basically the same as append in python.
+}
+for (let i = 1; i <= 30; ++i) { //age of the dogs. max age: 30. 
+    animal.dog.age.push(i); //push is basically the same as append in python.
+}
+for (let i = 20; i <= 80; i++) { //age of the elephants. max age: 80.
+    animal.elephant.age.push(i); //push is basically the same as append in python.
+}
+for (let i = 5; i <= 20; i++) { //age of the fishes. max age: 20.
+    animal.fish.age.push(i); //push is basically the same as append in python.
+}
+for (let i = 5; i <= 60; i++) { //age of the birds. max age: 60.
+    animal.bird.age.push(i); //push is basically the same as append in python.
+} //DO NOT CLOSE A FOR LOOP USING SEMICOLONS
+//for loops stop here.
+
+//functions start here
+function randomize_object(key) { //this randomizes between the animals.
+    const keys = Object.keys(key); //takes the key names of the animal object
+    const randomindex = Math.floor(Math.random() * keys.length); //math.floor rounds down to the nearest integer. math.random randomizes the length of the key list, so it randomizes an output every time.
+    const randomkey = keys[randomindex]; // basically takes the random length number and directs it to the object. I used variables to make things easier.
+    
+    console.log("Your pet is a " + randomkey + "!"); //your pet is a "tiger" !
+    return key[randomkey]; //function stops here.
+}
+
+function randomize_array(arr) { //this randomizes inside the arrays that are inside the object's objects.
+    const randomindex = Math.floor(Math.random() * arr.length);
+    const randomitem = arr[randomindex];
+    
+    return randomitem; //function stops here.
+}
+
+function printkeys(obj) { //this is to print out the properties for each animal. for example, the name, gender, eyecolor, age, skincolor, and specialFeature of the elephants. 
+    const keys = Object.keys(obj);
+    
+    keys.forEach(function(key){ //a function inside a function. this is the important part.
+       const arrayforthiskey = obj[key];
+       const randompick = randomize_array(arrayforthiskey); //randomized the array and outputs only one.
+       
+       console.log(key + ":", randompick); // skincolour: Dark grey
+    });//function of function ends here
+    
+    return obj; //function ends here
+}
+//functions end here.
+
+//execution starts here
+console.log("Welcome to Pet.io! Your pet is...");
+const pet = randomize_object(animal);
+printkeys(pet);
+console.log("COOL PET!");
+//execution ends here
